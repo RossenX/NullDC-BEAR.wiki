@@ -1,1 +1,1 @@
-Welcome to the NullDC-BEAR wiki!
+Wiki is still work on progress, for now check the main github page, there's a setup guide at the bottom half.
